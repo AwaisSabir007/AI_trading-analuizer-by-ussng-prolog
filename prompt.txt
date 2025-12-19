@@ -1,0 +1,77 @@
+
+i have to make the project in python this is tree of my project ai_trading_analyzer/
+│
+├── backend/
+│   ├── main.py               # Python engine (price generation + Prolog calls)
+│   ├── indicators.py         # RSI + EMA calculations
+│   ├── prolog_bridge.py      # Pyswip integration
+│   ├── scenarios.py          # Uptrend / Downtrend / Sideways generators
+│   ├── data_buffer.py        # Stores price history + signals
+│   └── trading.pl            # Prolog logic (support/resistance + signals)
+│
+├── ui/
+│   ├── app.py                # Flask backend
+│   ├── templates/
+│   │   └── index.html        # TradingView-style chart
+│   └── static/
+│       ├── chart.js          # JS chart logic
+│       ├── style.css         # UI styling
+│       └── script.js         # Fetch data + draw signals
+│
+└── README.md                 # Documentation  i have write the code of my backend and my backend i is working perfectly  so it is result of back " 1 98.78998949056128 hold b'No high-quality setup'
+2 97.33493744888435 hold b'No high-quality setup'
+3 99.41021818064742 hold b'No high-quality setup'
+4 101.464554908192 hold b'No high-quality setup'
+5 100.55760170310919 hold b'No high-quality setup'
+6 101.43179174438414 hold b'No high-quality setup'
+7 103.58342193108989 hold b'No high-quality setup'
+8 106.89221659562885 hold b'No high-quality setup'
+9 105.16496026852019 hold b'No high-quality setup'
+10 103.70834754602457 hold b'No high-quality setup'
+11 102.66249948051598 hold b'No high-quality setup'
+12 105.0676955374496 hold b'No high-quality setup'
+13 107.09360941177177 hold b'No high-quality setup'
+14 106.07374017582568 hold b'No high-quality setup'
+15 107.40715771759004 hold b'No high-quality setup'
+16 105.9276319241907 hold b'No high-quality setup'
+17 109.68013533256973 hold b'No high-quality setup'
+18 111.67264357534299 hold b'No high-quality setup'
+19 110.37774984482711 hold b'No high-quality setup'
+20 111.50311037411308 hold b'No high-quality setup'
+21 109.86788421295827 hold b'No high-quality setup'
+22 113.21035590761109 hold b'No high-quality setup'
+23 116.67268048984502 hold b'No high-quality setup'
+24 113.95220090451612 hold b'No high-quality setup'
+25 116.39501407680368 hold b'No high-quality setup'
+26 117.89075323674524 hold b'No high-quality setup'
+27 119.31679590770077 buy b'Strong BUY: SR + Trend + RSI + EMA'
+28 117.53701502759058 hold b'No high-quality setup'
+29 115.1198579348599 hold b'No high-quality setup'
+30 115.50651396477707 hold b'No high-quality setup'
+31 113.19427196623302 hold b'No high-quality setup'
+32 114.50116050017114 hold b'No high-quality setup'
+33 118.2210305549797 hold b'No high-quality setup'
+34 118.944548495006 buy b'Strong BUY: SR + Trend + RSI + EMA'
+35 118.26814982926675 hold b'No high-quality setup'
+36 115.71962916432123 hold b'No high-quality setup'
+37 119.36735889978699 hold b'No high-quality setup'
+38 121.45165860389912 hold b'No high-quality setup'
+39 124.05337132952758 buy b'Strong BUY: SR + Trend + RSI + EMA'
+40 122.72270898562181 hold b'No high-quality setup'
+41 124.97061815956968 hold b'No high-quality setup'
+42 123.51559243559863 hold b'No high-quality setup'
+43 122.38465269448784 hold b'No high-quality setup'
+44 125.96871679660975 hold b'No high-quality setup'
+45 129.9300764992709 hold b'No high-quality setup'
+46 128.91708793047377 hold b'No high-quality setup'
+47 132.65179986338785 hold b'No high-quality setup'
+48 134.40482847770824 hold b'No high-quality setup'
+49 136.09148812295913 buy b'Strong BUY: SR + Trend + RSI + EMA'
+50 135.98445667533923 hold b'No high-quality setup'
+51 139.53193918621562 hold b'No high-quality setup'
+52 141.9147358390858 hold b'No high-quality setup'
+53 139.7898858515836 hold b'No high-quality setup'
+54 140.21986241220813 hold b'No high-quality setup'
+55 138.7666201272578 hold b'No high-quality setup'
+56 138.11123790192607 hold b'No high-quality setup'
+57 136.81897094302954 hold b'No high-quality setup'"  

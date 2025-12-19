@@ -1,0 +1,5 @@
+numpy
+pyswip
+matplotlib
+mplfinance
+flask
